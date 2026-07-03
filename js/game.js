@@ -13,7 +13,7 @@ const CONFIG = {
     enabled: false,           // true → clickable banner replaces every "Promotions"
                              // button; false → regular green button (contact.promotions)
     image: "images/sale_banner.png",
-    link: "https://www.froggabio.com/default/sale"
+    link: "https://www.froggabio.com/promotions?utm_source=froggabio_game&utm_medium=game&utm_campaign=match_game&utm_content=promo_banner"
   },
   prizes: {
     vip: {
@@ -31,7 +31,7 @@ const CONFIG = {
     website:    "https://froggabio.com",
     phone:      "tel:+1-800-668-5222",
     email:      "mailto:info@froggabio.com",
-    promotions: "https://froggabio.com/promotions"
+    promotions: "https://www.froggabio.com/promotions?utm_source=froggabio_game&utm_medium=game&utm_campaign=match_game&utm_content=promotions_button"
   }
 };
 
