@@ -10,7 +10,7 @@ const CONFIG = {
   showCongratsScreen: false, // true → win flow includes the "Congratulations" claim
                              // screen; false → "Proceed" goes straight to the voucher
   promoBanner: {
-    enabled: true,           // true → clickable banner replaces every "Promotions"
+    enabled: false,           // true → clickable banner replaces every "Promotions"
                              // button; false → regular green button (contact.promotions)
     image: "images/sale_banner.png",
     link: "https://www.froggabio.com/default/sale"
