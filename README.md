@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="./assets/readme/hero.gif" width="100%"
+       alt="FroggaBio — Match the Cards: a phone shows the game board, two product cards turn face up and are confirmed as a match in green. Match five pairs in 45 seconds to win a prize at the booth.">
+</p>
+
 # FroggaBio — Match the Cards
 
 A mobile-first memory card matching game for FroggaBio trade show booths. Visitors open the link on their phone, match 5 pairs of product cards against a 45-second timer, and win a prize they show to a FroggaBio rep at the booth.
